@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Majd Welding Service</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; color: #333; }
+        header { background: #222; color: white; padding: 15px 0; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        section { padding: 20px; max-width: 1000px; margin: auto; }
+        h2 { color: #222; }
+        .services, .gallery { display: flex; flex-wrap: wrap; gap: 20px; }
+        .service, .gallery img { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); flex: 1 1 calc(33% - 40px); }
+        .gallery img { width: 100%; height: auto; }
+        footer { background: #222; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Majd Welding Service</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header><section id="about">
+    <h2>About Us</h2>
+    <p>With over 8 years of welding experience, Majd Welding Service specializes in MIG, CO₂, and metal fabrication. We build and repair security gates, doors, custom metal work, and more — delivering strong, precise, and professional results every time.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service">Security Gates & Doors</div>
+        <div class="service">Custom Metal Fabrication</div>
+        <div class="service">Welding Repairs</div>
+        <div class="service">MIG & CO₂ Welding</div>
+        <div class="service">Painting & Finishing</div>
+        <div class="service">On-Site Welding</div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="https://via.placeholder.com/300x200?text=Welding+Work+1" alt="Welding work 1">
+        <img src="https://via.placeholder.com/300x200?text=Welding+Work+2" alt="Welding work 2">
+        <img src="https://via.placeholder.com/300x200?text=Welding+Work+3" alt="Welding work 3">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> +27 78 169 4355</p>
+    <p><strong>Email:</strong> mjdabwrd950@gmail.com</p>
+    <p><strong>Address:</strong> 14 Tolbos St, Randpark Ridge, Randburg, 2169</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Majd Welding Service. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
